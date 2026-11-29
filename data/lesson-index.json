@@ -1276,5 +1276,28 @@
       "intuition": "接口保证继续成立时，内部实现可以替换。检查一次可能的变更会波及哪些模块，就能比较不同分界。",
       "example": "报表调用方按字段读取数据，存储模块自行管理列号。换存储格式时，可以集中修改存储模块。"
     }
+  },
+  {
+    "day": 78,
+    "title": "量化交易成本经济学（Transaction Cost Economics）",
+    "chineseName": "量化交易成本经济学",
+    "englishName": "Transaction Cost Economics",
+    "module": "组织与协作",
+    "discipline": "制度经济学",
+    "path": "content/lessons/day-078.md",
+    "sha256": "625e002f58cc943801d64937f6bb1d6107a117926c454a934dd0120c88db0ec7",
+    "source": "generated",
+    "publishedOn": "2026-11-29",
+    "sources": [
+      {
+        "url": "https://josephmahoney.web.illinois.edu/BA545_Fall%202013/Monteverde%20and%20Teece%20%281982%29.pdf",
+        "title": "Supplier Switching Costs and Vertical Integration in the Automobile Industry"
+      }
+    ],
+    "card": {
+      "definition": "把执行费用与搜寻、协调、监督、重新谈判和退出成本一起算，决定一项工作由谁做。",
+      "intuition": "一项投入只能服务当前合同，换合作方就可能要重做。签约前把这笔可预见的退出代价列入预算。",
+      "example": "外包报价与验收共46万元。若有50%概率多花30万元重谈和迁移，预期总成本为61万元。"
+    }
   }
 ]
