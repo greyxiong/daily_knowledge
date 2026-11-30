@@ -1299,5 +1299,28 @@
       "intuition": "一项投入只能服务当前合同，换合作方就可能要重做。签约前把这笔可预见的退出代价列入预算。",
       "example": "外包报价与验收共46万元。若有50%概率多花30万元重谈和迁移，预期总成本为61万元。"
     }
+  },
+  {
+    "day": 79,
+    "title": "假发现率（False Discovery Rate）",
+    "chineseName": "假发现率",
+    "englishName": "False Discovery Rate",
+    "module": "统计学与决策科学",
+    "discipline": "多重检验",
+    "path": "content/lessons/day-079.md",
+    "sha256": "121cd97935af8175c8467ec722019dd850d18654c3af4f88bb0788992a169f30",
+    "source": "generated",
+    "publishedOn": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://www.stat.cmu.edu/~ryantibs/journalclub/benjamini_1995.pdf",
+        "title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing"
+      }
+    ],
+    "card": {
+      "definition": "假发现率是重复运行整个筛查流程时，错误发现占全部发现比例的期望。没有发现的那轮记为零。",
+      "intuition": "若要从很多候选里选一批复测，可以控制这批结果中误报比例的长期平均。",
+      "example": "五项检验以5%为目标。第三小的p值为0.029，通过第三名的0.03阈值，且其后均未通过，便选出前三项。"
+    }
   }
 ]
