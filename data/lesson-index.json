@@ -1322,5 +1322,28 @@
       "intuition": "只看被挑中的那一批。哪轮一个也没挑中，那轮的误报比例就按零算。",
       "example": "团队反复试不同的按钮颜色。假设两轮分别挑出 10 个和 2 个「有效」改动，事后核实各有 2 个和 0 个误报。这两轮的误报比例是 20% 和 0%，平均为 10%。"
     }
+  },
+  {
+    "day": 80,
+    "title": "层级模型与部分汇聚（Hierarchical Models and Partial Pooling）",
+    "chineseName": "层级模型与部分汇聚",
+    "englishName": "Hierarchical Models and Partial Pooling",
+    "module": "统计学与决策科学",
+    "discipline": "贝叶斯统计",
+    "path": "content/lessons/day-080.md",
+    "sha256": "4917f86892c0c66bbb273330c7347b91875f1fd316caf9b082e9449acfb5a6c6",
+    "source": "generated",
+    "publishedOn": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://www.cs.columbia.edu/~blei/fogm/2023F/readings/Rubin1984.pdf#page=9",
+        "title": "Bayesianly Justifiable and Relevant Frequency Calculations for the Applied Statistician"
+      }
+    ],
+    "card": {
+      "definition": "几个团队用同一种办法但数据有多有少时，把本组结果与其他组的共同水平结合，估计每组的效果。",
+      "intuition": "测得的结果一样，证据也可能有强有弱。测量波动大的组多参考共同水平，测得更稳的组多参考自己。",
+      "example": "两个班都测出新教材多提高18分，其他班共同水平约8分。一个班测得较稳，调整为13分；另一个班波动较大，调整为9分。"
+    }
   }
 ]
