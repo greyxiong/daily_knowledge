@@ -1,8 +1,8 @@
-# 桌角知识卡 · Daily Knowledge
+# 桌面知识小岛
 
 把任务分给几个 AI Agent 之后，常常要等几分钟。去做别的事，可能刚开始就收到回复。可一旦忙进去，又容易忘了回来看。
 
-桌角知识卡就放在 Mac 桌面一角。等回复时点开一张，花 30–60 秒读懂一个概念。哪个 Agent 先回，就收起卡片接着聊。
+桌面知识小岛就放在 Mac 桌面一角。等回复时点开一张，花 30–60 秒读懂一个概念。哪个 Agent 先回，就收起卡片接着聊。
 
 **[下载 Mac 版（.dmg）](https://github.com/greyxiong/daily_knowledge/releases/latest/download/Daily-Knowledge.dmg)**　·　[先在网页上试读一张](https://daily-knowledge-steel.vercel.app/book/#try)
 
@@ -19,8 +19,8 @@
 适用于 macOS 13 及以上，支持 Apple 芯片和 Intel Mac。
 
 1. 下载并双击打开 `Daily-Knowledge.dmg`。
-2. 把 **Daily Knowledge** 图标拖进同一窗口里的 **Applications（应用程序）** 文件夹。
-3. 复制完成后，在访达的「应用程序」里双击 **Daily Knowledge**。
+2. 把左侧的 App 图标拖进同一窗口里的 **Applications（应用程序）** 文件夹。
+3. 复制完成后，从访达的「应用程序」打开刚复制的 App。
 
 <details>
 <summary>开发与维护</summary>
