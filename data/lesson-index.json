@@ -1345,5 +1345,28 @@
       "intuition": "测得的结果一样，证据也可能有强有弱。测量波动大的组多参考共同水平，测得更稳的组多参考自己。",
       "example": "两个班都测出新教材多提高18分，其他班共同水平约8分。一个班测得较稳，调整为13分；另一个班波动较大，调整为9分。"
     }
+  },
+  {
+    "day": 81,
+    "title": "概率预测校准（Probabilistic Forecast Calibration）",
+    "chineseName": "概率预测校准",
+    "englishName": "Probabilistic Forecast Calibration",
+    "module": "统计学与决策科学",
+    "discipline": "预测理论",
+    "path": "content/lessons/day-081.md",
+    "sha256": "88cda5eb6e4426537806e5e24d6ee61d85cf6c13ccab8fcbdff3968d9e38a9c8",
+    "source": "generated",
+    "publishedOn": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://www.weather.gov/media/owp/oh/hrl/docs/Wu_et_al_JH_Feb2010.pdf#page=9",
+        "title": "Generation of ensemble precipitation forecast from single-valued quantitative precipitation forecast for hydrologic ensemble prediction"
+      }
+    ],
+    "card": {
+      "definition": "把说过「有七成把握」的事放在一起，看其中是不是真的大约七成发生。这就是检查概率有没有校准。",
+      "intuition": "只看总平均会漏掉相反的偏差。预测很有把握时可能报得太高，没把握时又可能报得太低。",
+      "example": "小林给20张工单都报了70%的按时关闭概率，最后只有10张按时关闭。实际是50%，比他报的低20个百分点。"
+    }
   }
 ]
