@@ -4,7 +4,7 @@ import sanitizeHtml from 'sanitize-html';
 import {evaluate,braceEnd} from './safe-expression.mjs';
 
 const md=new MarkdownIt({html:true,linkify:true,breaks:false});
-const escape = text => String(text).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export const escape = text => String(text).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function findDirective(source,start,kind) {
  let cursor=start,depth=0,alternate=-1;
  while(cursor<source.length){const next=source.slice(cursor).search(/\{(?:#(?:if|each)\b|\/(?:if|each)\}|:else\})/);if(next<0)break;

@@ -42,6 +42,25 @@ test('the build emits the Vercel revision and exact hashes of the public lesson 
   assert.equal(manifest.commit,revision);
   const index=JSON.parse(fs.readFileSync(path.join(root,'data/lesson-index.json'),'utf8'));
   assert.deepEqual(manifest.lessons,index.map(({day,sha256})=>({day,sha256})));
+  const readPublic = file => fs.readFileSync(path.join(root, 'public', file), 'utf8');
+  const courses = JSON.parse(readPublic('data/courses.json'));
+  const {cards} = JSON.parse(readPublic('topics/cards.json'));
+  const dailyCards = new Map(cards.filter(card => card.day).map(card => [card.day, card]));
+  for (const course of courses) {
+    const example = dailyCards.get(course.day)?.example ?? course.decisionExample;
+    assert.ok(example && course.searchText.includes(example), 'Day ' + course.day);
+    assert.ok(readPublic('topics/lesson-' + course.day + '.html').includes(course.bodyHtml));
+  }
+  for (const card of cards) {
+    const slug = card.day ? 'lesson-' + card.day : 'guide-' + card.slug;
+    const html = readPublic('topics/' + slug + '.html');
+    const example = card.example.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+    assert.ok(html.includes('<h2>用在重要决定里</h2><p>' + example + '</p>'), slug);
+  }
+  const book = readPublic('book/index.html');
+  const samples = JSON.parse(book.match(/id="examples">(.+?)<\/script>/s)[1]);
+  for (const sample of samples) assert.deepEqual(sample, dailyCards.get(sample.day));
+  assert.ok(book.split('<script type="application/json"')[0].includes(samples[0].example));
   const archive=fs.readFileSync(path.join(root,'public/content/versions/day-001-v1.md'));
   assert.equal(createHash('sha256').update(archive).digest('hex'),'b425552c90252eb7e85a6b3882f481ca53dca62c04eadabc8f869d1f1f0ac59d');
   assert.deepEqual(fs.readFileSync(path.join(root,'public/assets/katex-LICENSE.txt')),fs.readFileSync('node_modules/katex/LICENSE'));
