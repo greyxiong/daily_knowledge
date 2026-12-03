@@ -1420,5 +1420,28 @@
       "intuition": "只看总平均会漏掉相反的偏差。预测很有把握时可能报得太高，没把握时又可能报得太低。",
       "example": "辞职接单前，你翻出过去写下「七成把握能签」的二十次洽谈，最后只签了十单。照原先的七成排预算会太乐观。先按实际记录重估能签多少单，再看眼下是否养得起自己。"
     }
+  },
+  {
+    "day": 82,
+    "title": "恰当评分规则（Proper Scoring Rules）",
+    "chineseName": "恰当评分规则",
+    "englishName": "Proper Scoring Rules",
+    "module": "统计学与决策科学",
+    "discipline": "预测理论",
+    "path": "content/lessons/day-082.md",
+    "sha256": "b07d28ad3de43aaeae14fa445c0820e704265a79b778194b3b9a20651486a0d1",
+    "source": "generated",
+    "publishedOn": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://www.u-cursos.cl/ingenieria/2025/1/CI71C/1/material_docente/bajar?bajar=1&id=8745481#page=1",
+        "title": "Verification of Forecasts Expressed in Terms of Probability"
+      }
+    ],
+    "card": {
+      "definition": "给概率预测设计一种扣分法。长期算下来，如实报出自己的把握，比故意报高或报低更划算。",
+      "intuition": "两个人都猜中时，报得更肯定的那次可能赢。猜得越肯定，猜错扣得越重，所以要把猜中和猜错都算进去。",
+      "example": "小林考虑辞职转行。对同一批申请，他的面试概率平均扣0.25分，同类岗位的历史概率平均扣0.21分。历史概率表现更好，他先保留工作继续求职。"
+    }
   }
 ]
