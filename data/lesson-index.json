@@ -1443,5 +1443,28 @@
       "intuition": "两个人都猜中时，报得更肯定的那次可能赢。猜得越肯定，猜错扣得越重，所以要把猜中和猜错都算进去。",
       "example": "小林考虑辞职转行。对同一批申请，他的面试概率平均扣0.25分，同类岗位的历史概率平均扣0.21分。历史概率表现更好，他先保留工作继续求职。"
     }
+  },
+  {
+    "day": 83,
+    "title": "保形预测（Conformal Prediction）",
+    "chineseName": "保形预测",
+    "englishName": "Conformal Prediction",
+    "module": "统计学与决策科学",
+    "discipline": "不确定性量化",
+    "path": "content/lessons/day-083.md",
+    "sha256": "54701a195970864193f5c6b9221f4070eccfb7416d2c44729f9bab60cf3f0aa0",
+    "source": "generated",
+    "publishedOn": "2026-12-05",
+    "sources": [
+      {
+        "url": "https://arxiv.org/html/1905.03222",
+        "title": "Conformalized Quantile Regression"
+      }
+    ],
+    "card": {
+      "definition": "模型只给出一个预测数字时，用它在没见过的记录上猜偏了多少，给下一次结果加一个范围。",
+      "intuition": "先把过去的误差从小到大排好。想少漏掉一些结果，就得参考更大的误差。新情况和旧记录差得太远时，要重新核对范围。",
+      "example": "小林选租房地点，要留45分钟通勤接孩子。用过去误差估算后，甲处上限43分钟，乙处49分钟。他先考察甲处，也留了备用接送方案。"
+    }
   }
 ]
