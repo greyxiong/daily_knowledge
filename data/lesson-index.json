@@ -1466,5 +1466,28 @@
       "intuition": "先把过去的误差从小到大排好。想少漏掉一些结果，就得参考更大的误差。新情况和旧记录差得太远时，要重新核对范围。",
       "example": "小林选租房地点，要留45分钟通勤接孩子。用过去误差估算后，甲处上限43分钟，乙处49分钟。他先考察甲处，也留了备用接送方案。"
     }
+  },
+  {
+    "day": 84,
+    "title": "因果迁移（Causal Transportability）",
+    "chineseName": "因果迁移",
+    "englishName": "Causal Transportability",
+    "module": "因果推断与研究设计",
+    "discipline": "因果推断",
+    "path": "content/lessons/day-084.md",
+    "sha256": "79157427c3b5c15df5d6f7d26c4909adf0975fde587ce415ef6ca0c52c982245",
+    "source": "generated",
+    "publishedOn": "2026-12-06",
+    "sources": [
+      {
+        "url": "https://stacks.cdc.gov/view/cdc/30648/cdc_30648_DS1.pdf#page=1",
+        "title": "Assessing the Generalizability of Randomized Trial Results to Target Populations"
+      }
+    ],
+    "card": {
+      "definition": "一个地方试过有效的做法，换到另一群人身上会有多大效果？先看这两群人有哪些会影响效果的差异。",
+      "intuition": "同一教程可能更帮新手。新网站的新手更少时，即使对每类人的帮助一样，整个网站的平均收益也会变小。",
+      "example": "小林考虑辞职参加转行培训。报告里的学员多有编程基础，他找不到零基础学员的效果，于是先在职试读入门课，再决定要不要报名。"
+    }
   }
 ]
