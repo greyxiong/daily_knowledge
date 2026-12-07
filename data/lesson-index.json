@@ -1489,5 +1489,28 @@
       "intuition": "同一教程可能更帮新手。新网站的新手更少时，即使对每类人的帮助一样，整个网站的平均收益也会变小。",
       "example": "小林考虑辞职参加转行培训。报告里的学员多有编程基础，他找不到零基础学员的效果，于是先在职试读入门课，再决定要不要报名。"
     }
+  },
+  {
+    "day": 85,
+    "title": "合成控制法（Synthetic Control Method）",
+    "chineseName": "合成控制法",
+    "englishName": "Synthetic Control Method",
+    "module": "因果推断与研究设计",
+    "discipline": "计量经济学",
+    "path": "content/lessons/day-085.md",
+    "sha256": "27eecbc65e43c953566950096864fcc4d6136ac46c7e4ec1381f5b6b25ab1b19",
+    "source": "generated",
+    "publishedOn": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://business.baylor.edu/scott_cunningham/teaching/abadie-diamond-and-hainmuel.pdf#page=1",
+        "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California’s Tobacco Control Program"
+      }
+    ],
+    "card": {
+      "definition": "找不到一个合适的地方做对照时，把几个没实施新做法的地方按比例拼起来，估计试点如果照旧会怎样。",
+      "intuition": "先看这条拼出来的记录能不能跟上试点过去的变化。比例先定好，再比较新做法实施后的差距。",
+      "example": "选长租地点，小林想知道夜间公交能否让她少打车。她先用几个没增开公交的社区拼出对照。若开线前走势贴合、开线后备选社区的打车量低于对照，她就优先实测末班车。"
+    }
   }
 ]
