@@ -1512,5 +1512,28 @@
       "intuition": "先看这条拼出来的记录能不能跟上试点过去的变化。比例先定好，再比较新做法实施后的差距。",
       "example": "选长租地点，小林想知道夜间公交能否让她少打车。她先用几个没增开公交的社区拼出对照。若开线前走势贴合、开线后备选社区的打车量低于对照，她就优先实测末班车。"
     }
+  },
+  {
+    "day": 86,
+    "title": "断点回归设计（Regression Discontinuity Design）",
+    "chineseName": "断点回归设计",
+    "englishName": "Regression Discontinuity Design",
+    "module": "因果推断与研究设计",
+    "discipline": "计量经济学",
+    "path": "content/lessons/day-086.md",
+    "sha256": "228b8b91d6d601daa292e73da2027ca65af226d32476c288868fad79ffe9e37b",
+    "source": "generated",
+    "publishedOn": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.princeton.edu/~davidlee/wp/RDrand.pdf#page=3",
+        "title": "Randomized experiments from non-random selection in U.S. House elections"
+      }
+    ],
+    "card": {
+      "definition": "满一定分数才给补助时，比较刚过线和刚没过线的人，可以估计补助对门槛附近的人有什么影响。",
+      "intuition": "分数高的人本来就可能更容易完成课程。先看结果是否在过线那一点突然变了，再查同一门槛有没有改动别的待遇。",
+      "example": "小林考虑请无薪假进修。他先查以往学员刚过补助线时，完成率是否突然上升。若跨线只多了补助且差距够大，他把拿到补助列为请假的条件。"
+    }
   }
 ]
