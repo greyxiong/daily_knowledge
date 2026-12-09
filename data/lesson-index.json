@@ -1535,5 +1535,32 @@
       "intuition": "分数高的人本来就可能更容易完成课程。先看结果是否在过线那一点突然变了，再查同一门槛有没有改动别的待遇。",
       "example": "小林考虑请无薪假进修。他先查以往学员刚过补助线时，完成率是否突然上升。若跨线只多了补助且差距够大，他把拿到补助列为请假的条件。"
     }
+  },
+  {
+    "day": 87,
+    "title": "负对照（Negative Controls）",
+    "chineseName": "负对照",
+    "englishName": "Negative Controls",
+    "module": "因果推断与研究设计",
+    "discipline": "流行病学",
+    "path": "content/lessons/day-087.md",
+    "sha256": "3c8016105968f5ff83d36ebf482c9c8b11a08d7e2dca9f04910e364179a2ffcb",
+    "source": "generated",
+    "publishedOn": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7314269/",
+        "title": "Further Evidence for Bias in Observational Studies of Influenza Vaccine Effectiveness: The 2009 Influenza A(H1N1) Pandemic"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3053408/",
+        "title": "Negative Controls: A Tool for Detecting Confounding and Bias in Observational Studies"
+      }
+    ],
+    "card": {
+      "definition": "想知道一件事有没有用，可以多查一个它按理影响不了、却可能受同样偏差影响的结果。这就是负对照。",
+      "intuition": "如果这个结果也出现了差距，先查两组原本就有哪些不同。两项差距不能直接相减。",
+      "example": "小林想辞职上转行班，发现学员结业后更常获面试。她查到学员在报名之前就更常收到面试邀请，于是先保留工作，再找起点相近的记录。"
+    }
   }
 ]
