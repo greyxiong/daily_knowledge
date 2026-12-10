@@ -1562,5 +1562,28 @@
       "intuition": "如果这个结果也出现了差距，先查两组原本就有哪些不同。两项差距不能直接相减。",
       "example": "小林想辞职上转行班，发现学员结业后更常获面试。她查到学员在报名之前就更常收到面试邀请，于是先保留工作，再找起点相近的记录。"
     }
+  },
+  {
+    "day": 88,
+    "title": "因果中介分析（Causal Mediation Analysis）",
+    "chineseName": "因果中介分析",
+    "englishName": "Causal Mediation Analysis",
+    "module": "因果推断与研究设计",
+    "discipline": "因果推断",
+    "path": "content/lessons/day-088.md",
+    "sha256": "83f387a0dd88ac484eb8bb3b557f9dae4c3e86c92f7eba029db1e2dbe63afd28",
+    "source": "generated",
+    "publishedOn": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://dtingley.scholars.harvard.edu/sites/g/files/omnuum8551/files/dtingley/files/pm-mediation.pdf#page=1",
+        "title": "A General Approach to Causal Mediation Analysis"
+      }
+    ],
+    "card": {
+      "definition": "一个办法有用时，可以再问：它先改变了什么，才影响最终结果？因果中介分析尝试估计有多少作用经过那个环节。",
+      "intuition": "培训班里做作品多的人更常获面试，可能也因为他们本来就有经验。要把作用算给作品，还要查这种原有差别。",
+      "example": "小林考虑请无薪假读转行班。若自己在职也能完成同等质量的作品，她再比较导师推荐等额外机会。班方说不清这些机会，她就先在职试做。"
+    }
   }
 ]
