@@ -1585,5 +1585,28 @@
       "intuition": "培训班里做作品多的人更常获面试，可能也因为他们本来就有经验。要把作用算给作品，还要查这种原有差别。",
       "example": "小林考虑请无薪假读转行班。若自己在职也能完成同等质量的作品，她再比较导师推荐等额外机会。班方说不清这些机会，她就先在职试做。"
     }
+  },
+  {
+    "day": 89,
+    "title": "漂移扩散模型（Drift Diffusion Model）",
+    "chineseName": "漂移扩散模型",
+    "englishName": "Drift Diffusion Model",
+    "module": "行为与判断",
+    "discipline": "认知科学",
+    "path": "content/lessons/day-089.md",
+    "sha256": "97475b1ca5493a75d5dc854a0e558503dd8a6450830c030b59281fb2be3d4cb6",
+    "source": "generated",
+    "publishedOn": "2026-12-11",
+    "sources": [
+      {
+        "url": "https://web.stanford.edu/class/psych205/papers/Ratcliff-McCoon-2008.pdf#page=21",
+        "title": "The Diffusion Decision Model: Theory and Data for Two-Choice Decision Tasks"
+      }
+    ],
+    "card": {
+      "definition": "在两个答案间判断时，线索一点点累积，也会来回波动。哪边先攒到足够证据，就先作出哪个判断。",
+      "intuition": "答得快可能是线索更清楚，也可能是没看够就作答。把用时和答错的次数放在一起看，才容易分清。",
+      "example": "小林想花钱上质检转行班。试学后，她用难度相近的零件图比较速度和漏判。甲让她答得快却多漏缺陷，乙让她看得更快也更准，她先考察乙班。"
+    }
   }
 ]
