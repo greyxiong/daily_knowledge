@@ -1608,5 +1608,28 @@
       "intuition": "答得快可能是线索更清楚，也可能是没看够就作答。把用时和答错的次数放在一起看，才容易分清。",
       "example": "小林想花钱上质检转行班。试学后，她用难度相近的零件图比较速度和漏判。甲让她答得快却多漏缺陷，乙让她看得更快也更准，她先考察乙班。"
     }
+  },
+  {
+    "day": 90,
+    "title": "概率权重（Probability Weighting）",
+    "chineseName": "概率权重",
+    "englishName": "Probability Weighting",
+    "module": "行为与判断",
+    "discipline": "行为经济学",
+    "path": "content/lessons/day-090.md",
+    "sha256": "9776f29f072865020aecc1e99662dde21f8f158977c55189ade6c5595f73aaf0",
+    "source": "generated",
+    "publishedOn": "2026-12-12",
+    "sources": [
+      {
+        "url": "https://www.christosaioannou.com/Advances_in_Prospect_Theory.pdf#page=1",
+        "title": "Advances in Prospect Theory: Cumulative Representation of Uncertainty"
+      }
+    ],
+    "card": {
+      "definition": "知道一件事发生的机会有多大，还要问它在选择里占了多少分量。概率权重描述的是后者。",
+      "intuition": "同样知道中奖概率很小，有人仍会让大奖左右选择。有多看重这个机会，与它实际多常发生是两回事。",
+      "example": "小林考虑为工作搬家。公司说少数人很快能调到她最想去的城市。她把调不成时的通勤和租金也算进去，决定先问同岗位实际有多少人调成功，再签租约。"
+    }
   }
 ]
