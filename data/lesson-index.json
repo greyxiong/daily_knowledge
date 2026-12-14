@@ -1631,5 +1631,28 @@
       "intuition": "同样知道中奖概率很小，有人仍会让大奖左右选择。有多看重这个机会，与它实际多常发生是两回事。",
       "example": "小林考虑为工作搬家。公司说少数人很快能调到她最想去的城市。她把调不成时的通勤和租金也算进去，决定先问同岗位实际有多少人调成功，再签租约。"
     }
+  },
+  {
+    "day": 91,
+    "title": "批量与流动时间（Batching and Flow Time）",
+    "chineseName": "批量与流动时间",
+    "englishName": "Batching and Flow Time",
+    "module": "组织与协作",
+    "discipline": "运营管理",
+    "path": "content/lessons/day-091.md",
+    "sha256": "dca3e5ff582ac6a9f79daf078878594f4cd201cfb321533338cb231f7e63eabd",
+    "source": "generated",
+    "publishedOn": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.tandfonline.com/doi/pdf/10.1080/21693277.2022.2092564#page=2",
+        "title": "Use of DES to develop a decision support system for lot size decision-making in manufacturing companies"
+      }
+    ],
+    "card": {
+      "definition": "做完几件就交接，下游可以早点开工。这几件组成每次转运的批量。流动时间是每件从进来等到最终交付的时间。",
+      "intuition": "小批能更早交出第一批，但每交一次都可能要搬运、登记或准备。累加这些开销，再比较什么时候交齐。",
+      "example": "小林搬家，想先把床品送到新家，让家人早点布置房间。她先问搬运起步价和电梯可用次数。若多跑一趟代价太高，就把床品单独标明，到新家先拆。"
+    }
   }
 ]
