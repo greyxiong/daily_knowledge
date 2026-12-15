@@ -1654,5 +1654,28 @@
       "intuition": "小批能更早交出第一批，但每交一次都可能要搬运、登记或准备。累加这些开销，再比较什么时候交齐。",
       "example": "小林搬家，想先把床品送到新家，让家人早点布置房间。她先问搬运起步价和电梯可用次数。若多跑一趟代价太高，就把床品单独标明，到新家先拆。"
     }
+  },
+  {
+    "day": 92,
+    "title": "可信承诺（Credible Commitment）",
+    "chineseName": "可信承诺",
+    "englishName": "Credible Commitment",
+    "module": "组织与协作",
+    "discipline": "博弈论",
+    "path": "content/lessons/day-092.md",
+    "sha256": "b583a0ffe8bd4245703956a69a7fc80888671a72bc36eb89c785198fa8c5d3d8",
+    "source": "generated",
+    "publishedOn": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://users.nber.org/~rdehejia/%21%40%24devo/Lecture%2007%20Savings/supplemental/Ashraff_Karland_Yinn_SEED.pdf#page=3",
+        "title": "Tying Odysseus to the Mast: Evidence from a Commitment Savings Product in the Philippines"
+      }
+    ],
+    "card": {
+      "definition": "想让别人能照你的约定做安排，可以提前设置执行办法，让未来更容易守约，或让改约有可核实的代价。",
+      "intuition": "先想临时有更好的机会时，谁能改原安排、改了有什么后果。对方看得见这些约束，才有依据安排自己的事。",
+      "example": "小林考虑请无薪假进修。她和伴侣先定每周哪两晚接娃，再确认加班时谁能替班。若替班排不出来，她就先试可改期的课程。"
+    }
   }
 ]
