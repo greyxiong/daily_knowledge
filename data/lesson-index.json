@@ -1700,5 +1700,28 @@
       "intuition": "同样有三台设备，只需一台工作可坏两台，必须两台同时工作就只可坏一台。还要检查什么事故会一起带走多台。",
       "example": "小林考虑异地工作。母亲复诊每次要一位司机和一位陪诊者。她按时段核对谁能担任哪个角色，发现有时只有司机有空，于是先落实替班，再决定是否接下难请假的工作。"
     }
+  },
+  {
+    "day": 94,
+    "title": "序贯概率比检验（Sequential Probability Ratio Test）",
+    "chineseName": "序贯概率比检验",
+    "englishName": "Sequential Probability Ratio Test",
+    "module": "统计学与决策科学",
+    "discipline": "序贯分析",
+    "path": "content/lessons/day-094.md",
+    "sha256": "447331807aa50290d353fe06d75041a10f4f511315ea29616c2fd4361a986c79",
+    "source": "generated",
+    "publishedOn": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc254.htm",
+        "title": "What is Sequential Sampling?"
+      }
+    ],
+    "card": {
+      "definition": "边测试边决定是否停下。先定两个可能的失败率和两条停止线，再用每次结果更新哪一个失败率更能解释目前的数据。",
+      "intuition": "一次失败可能很常见。把前面的通过和失败都算进去，累计证据碰到某一侧的线才停，夹在中间就继续测。",
+      "example": "小林试走新工作的通勤路线，事先定好能接受的超时频率。若工作日试走累积的证据触到高超时那条线，她先谈弹性到岗，再决定是否接下工作。"
+    }
   }
 ]
