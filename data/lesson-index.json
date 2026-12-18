@@ -1723,5 +1723,28 @@
       "intuition": "一次失败可能很常见。把前面的通过和失败都算进去，累计证据碰到某一侧的线才停，夹在中间就继续测。",
       "example": "小林试走新工作的通勤路线，事先定好能接受的超时频率。若工作日试走累积的证据触到高超时那条线，她先谈弹性到岗，再决定是否接下工作。"
     }
+  },
+  {
+    "day": 95,
+    "title": "价值敏感设计（Value Sensitive Design）",
+    "chineseName": "价值敏感设计",
+    "englishName": "Value Sensitive Design",
+    "module": "系统与工程",
+    "discipline": "人机交互",
+    "path": "content/lessons/day-095.md",
+    "sha256": "30c1b8b46665a67a3249492011fca36940d68f1ee6ed8c3eb4691f3b8315f4e2",
+    "source": "generated",
+    "publishedOn": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://dada.cs.washington.edu/research/tr/2002/12/UW-CSE-02-12-01.pdf#page=1",
+        "title": "Value Sensitive Design: Theory and Methods"
+      }
+    ],
+    "card": {
+      "definition": "设计一个功能时，先找出谁会受影响，也问那些不用它却会被记录或收到通知的人。他们在乎的事，要能落实到产品上。",
+      "intuition": "界面上的暂停按钮只是一步。先看人能否找到并使用它，再确认按下去后，另一端真的收不到新内容。",
+      "example": "小林给父亲选远程照护工具。她先问谁能看画面、家人能否暂停。试用发现只能拔电源才能停，她决定先试一键求助，再看是否需要由父亲发起视频。"
+    }
   }
 ]
