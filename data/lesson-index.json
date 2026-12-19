@@ -1746,5 +1746,28 @@
       "intuition": "界面上的暂停按钮只是一步。先看人能否找到并使用它，再确认按下去后，另一端真的收不到新内容。",
       "example": "小林给父亲选远程照护工具。她先问谁能看画面、家人能否暂停。试用发现只能拔电源才能停，她决定先试一键求助，再看是否需要由父亲发起视频。"
     }
+  },
+  {
+    "day": 96,
+    "title": "适应性实验（Adaptive Experimentation）",
+    "chineseName": "适应性实验",
+    "englishName": "Adaptive Experimentation",
+    "module": "统计学与决策科学",
+    "discipline": "实验设计",
+    "path": "content/lessons/day-096.md",
+    "sha256": "dc47d9a75ac559cfb549047e566e1a28b64333dc8f1e5f4cbe8856c0dd994410",
+    "source": "generated",
+    "publishedOn": "2026-12-19",
+    "sources": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8054003/",
+        "title": "Confidence intervals for policy evaluation in adaptive experiments"
+      }
+    ],
+    "card": {
+      "definition": "实验进行中，可以按先定好的办法，用早期结果调整后面的人如何分组。每次抽签时，要记下各方案被抽中的机会。",
+      "intuition": "某方案的成功可能集中在更容易的那批。比较两种方案时，要补偿它在各批被尝试的机会差异，也要给每种方案留测试机会。",
+      "example": "小林转行前试两种学习方式。视频课看起来领先，她发现视频多配到简单题，于是继续用同难度的题随机比较，再决定要不要报长期班。"
+    }
   }
 ]
